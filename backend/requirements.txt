@@ -1,0 +1,7 @@
+fastapi
+httpx
+pydantic
+python-dotenv
+reportlab
+requests
+uvicorn
