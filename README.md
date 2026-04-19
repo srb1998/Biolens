@@ -157,4 +157,5 @@ Current sample targets:
 ## Notes
 
 - `.gitignore` currently excludes the root `.env`, generated PDFs, caches, and the local blueprint PDF.
+- The project currently expects environment variables to live in the root `.env` file.
 - If you want to publish sample PDFs or the blueprint intentionally, remove those lines from `.gitignore` before pushing.
